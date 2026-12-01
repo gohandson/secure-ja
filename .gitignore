@@ -1,0 +1,12 @@
+# setup.sh が生成するローカルプロキシ（upstream/ から毎回作り直せるのでコミットしない）
+/proxy/
+
+# STEP 01 で参加者が go generate により書き出す生成物。STEP 01 ではコミットせず、
+# 参加者自身が生成する。STEP 02 以降は「生成済み」の状態を再現するためにコミットする。
+/skeleton/step01/zz_generated.go
+/solution/step01/zz_generated.go
+
+# ビルドで生成されるバイナリ
+/skeleton/*/secureapp
+/solution/*/secureapp
+/tools/mkproxy/mkproxy

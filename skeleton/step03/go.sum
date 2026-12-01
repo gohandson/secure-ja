@@ -1,0 +1,6 @@
+example.com/securemem v1.0.1 h1:JUsD3sNfSkI+fOXMm0FlSUVYAD4dPkXeD/zZf2QpY7U=
+example.com/securemem v1.0.1/go.mod h1:8e889AhQv+WHCZXxAJog4S/lOrNgspiAB7n1CfyJsqk=
+example.com/securestring v1.0.1 h1:FHxLoqWtPGqaCNCMwcO59FSmnErmyXh0QKCWZ21q91A=
+example.com/securestring v1.0.1/go.mod h1:HI8TYTtX8d/JZCztiFOj4Ao0Rvy/WNQeGdd/gZ2FDEk=
+example.com/securestring-gen v1.0.0 h1:Ju/peVqBYjZeAYZxN5vrrfvH+Mc4Y3Huq5gAKveP8Lk=
+example.com/securestring-gen v1.0.0/go.mod h1:rhmcY8IqXXR8ARpx2JC7xr2hr3K55Hli8S0DMWS0XLU=
